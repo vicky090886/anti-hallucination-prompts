@@ -22,8 +22,7 @@ Compatible with:
 | Prompt | Purpose |
 |---|---|
 | anti_hallucination_control.md | Reduce hallucinations and assumption drift |
-| concise_mode.md | Concise execution-focused communication |
-| stability_first_engineering.md | Prevent overengineering and unstable code changes |
+
 
 ---
 
